@@ -1,0 +1,33 @@
+{
+  "name": "codereview",
+  "displayName": "AI Code Reviewer",
+  "version": "1.0.0",
+  "main": "./extension.js",
+  "type": "module",
+
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+
+  "activationEvents": [
+    "onCommand:ai-review.run"
+  ],
+
+  "contributes": {
+    "commands": [
+      {
+        "command": "ai-review.run",
+        "title": "Run AI Code Review"
+      }
+    ]
+  },
+
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+
+  "dependencies": {
+    "@google/genai": "^1.45.0",
+    "dotenv": "^17.3.1"
+  }
+}
